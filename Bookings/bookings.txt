@@ -1,0 +1,9 @@
+Customer : Ravi
+Movie : Pushpa 2
+Theater : INOX
+Show : 10:00 AM
+Tickets : 1
+Amount : 250
+Remaining Balance : 2750
+Date : 2026-06-09
+----------------------------------
